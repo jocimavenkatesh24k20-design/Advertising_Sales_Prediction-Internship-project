@@ -61,17 +61,17 @@ Run the Streamlit application
 streamlit run app.py
 
 
-📈 Input Features
+ Input Features
 
 - TV Advertisement Budget
 - Radio Advertisement Budget
 - Newspaper Advertisement Budget
 
-🎯 Output
+ Output
 
 - Predicted Product Sales
 
-📚 Learning Outcomes
+Learning Outcomes
 
 - Data Analysis using Pandas
 - Data Visualization using Matplotlib and Seaborn
